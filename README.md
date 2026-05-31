@@ -10,3 +10,7 @@ Personal notes and experiments with Claude Code.
 ## Getting started
 
 Clone the repo and explore the files.
+
+## License
+
+This project is for personal use.
